@@ -1,0 +1,6 @@
+@PortfolioApp.WebAPI_HostAddress = http://localhost:5118
+
+GET {{PortfolioApp.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

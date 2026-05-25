@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/PortfolioApp.Mobile/PortfolioApp.Mobile.csproj" />
+  <Project Path="src/PortfolioApp.Shared/PortfolioApp.Shared.csproj" />
+  <Project Path="src/PortfolioApp.WebAPI/PortfolioApp.WebAPI.csproj" />
+</Solution>
